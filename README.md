@@ -47,7 +47,7 @@
 
 ## ⚡ Flagships
 
-### 🐯 Thor Thunder Tigress Platform: edge GPU cluster, data curation, multi-engine serving
+### 🐯 Thor Thunder Tigress Platform: fullstack private LLM cloud platform for edge hardware
 
 <p align="center">
   <a href="https://github.com/arpanpathak/thor-thunder-tigress-platform">
@@ -63,13 +63,53 @@
   <a href="https://voltforge.tech"><img src="https://img.shields.io/badge/Live-voltforge.tech-58c4ff?style=for-the-badge" alt="Live at voltforge.tech"/></a>
 </p>
 
-> **Full-stack hardware and software platform** to build a distributed edge GPU cluster, curate data to fine-tune LLMs, and serve them through a multi-engine inference layer: **vLLM, Ollama, TensorRT Edge LLM, llama.cpp, SGLang**.
->
-> **Data curation.** 13,114 training examples (6.5M tokens, 35 sources), checked by `spark` against slop and the five Rust rules, with before/after scoring for the fine-tune.
->
-> **Secured hosting, bring your own domain.** One encrypted key per person. A launch note states what is stored and what is not. voltforge.tech forwards to the cluster over Tailscale.
->
-> **OpenAI-compatible model routing that every harness plugs into**: Claude Code, openBatarangs, OpenCode, all on one API. The 30+ chapter book covers the cluster, the checker, the data pipeline, serving, security and keyring crypto.
+<p align="center"><b>Engines</b></p>
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/nvidia.png" alt="TensorRT Edge-LLM" height="40"><br><sub>TensorRT Edge-LLM</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/nvidia.png" alt="TensorRT-LLM" height="40"><br><sub>TensorRT-LLM</sub></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/vllm-dark.png"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/vllm-light.png" alt="vLLM" height="28"></picture><br><sub>vLLM</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/sglang.svg" alt="SGLang" height="30"><br><sub>SGLang</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/llamacpp.jpg" alt="llama.cpp" height="40"><br><sub>llama.cpp</sub></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/ollama-dark.png"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/ollama.svg" alt="Ollama" height="40"></picture><br><sub>Ollama</sub></td>
+  </tr>
+</table>
+</div>
+
+<p align="center"><b>Coding agents</b></p>
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/claude.svg" alt="Claude Code" height="40"><br><sub>Claude Code</sub></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/opencode-dark.svg"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/opencode-light.svg" alt="OpenCode" height="24"></picture><br><sub>OpenCode</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/openbatrangs.svg" alt="openBatarangs" height="40"><br><sub>openBatarangs</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/deepcode.svg" alt="Deep Code" height="40"><br><sub>Deep Code</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/deepseek.png" alt="DeepSeek Harness" height="40"><br><sub>DeepSeek Harness</sub></td>
+  </tr>
+</table>
+</div>
+
+<p align="center"><b>Models</b></p>
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/gemma.svg" alt="Gemma 4" height="40"><br><sub>Gemma 4</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/qwen.png" alt="Qwen" height="40"><br><sub>Qwen</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/nvidia.png" alt="Nemotron" height="40"><br><sub>Nemotron</sub></td>
+  </tr>
+</table>
+</div>
+
+- Engines: TensorRT Edge-LLM, vLLM, llama.cpp, Ollama. Any OpenAI-compatible backend (SGLang, `trtllm-serve`) can be added.
+- API: OpenAI `/v1/chat/completions` and Anthropic `/v1/messages`, routed by model name.
+- Coding agents: Claude Code, OpenCode, openBatarangs, Deep Code, DeepSeek Harness. One command each.
+- Models: Gemma 4 26B-A4B, 12B and 31B; Qwen3.6 35B-A3B and 27B; Qwen3.8 Flash Next and 27B; Qwen3.5 9B; Qwen2.5-Coder 7B; Nemotron 3 Nano 30B-A3B; Nemotron 3.5 Lightning 30B-A3B, Bolt 74B-A9B and Super VL 120B-A12B. Gemma 4 26B-A4B and Qwen3.6 35B-A3B are served now.
+- Chat UI: web search with citations, image and PDF attachments up to 200 MB.
+- Hosting: one encrypted key per person; voltforge.tech forwards to the cluster over Tailscale.
+- Eval: `spark` scores model output for prose and code quality.
+- Training data: 13,114 examples, 6.5M tokens, 35 sources.
+- Docs: a 30+ chapter book on the cluster, serving, data pipeline, security and keyring crypto.
 
 <p align="center">
   <img src="https://img.shields.io/badge/vLLM-2F58CD?style=flat-square&logo=vllm&logoColor=white" alt="vLLM"/>
@@ -172,7 +212,7 @@
     </td>
     <td align="center" width="33%">
       <b>🐯 <a href="https://github.com/arpanpathak/thor-thunder-tigress-platform">thor-thunder-tigress</a></b><br/>
-      <sub>Rust · edge GPU cluster · multi-engine serving</sub>
+      <sub>Rust · fullstack edge LLM cloud · multi-engine serving</sub>
     </td>
     <td align="center" width="33%">
       <b>⚡ <a href="https://github.com/arpanpathak/gpu-parallel-book">gpu-parallel-book</a></b><br/>
