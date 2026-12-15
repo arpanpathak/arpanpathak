@@ -47,77 +47,29 @@
 
 ## ⚡ Flagships
 
-### 🐯 Thor Thunder Tigress Platform: fullstack private LLM cloud platform for edge hardware
+### 🐯 Tigress Cub v2 & Thor Thunder Tigress Platform: sovereign 26B-A4B MoE LLM & edge cloud
 
 <p align="center">
   <a href="https://github.com/arpanpathak/thor-thunder-tigress-platform">
-    <img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/book/src/art/cub.svg" alt="The Thor Tigress Cub" width="150"/>
+    <img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/book/src/art/cub.svg" alt="The Thor Tigress Cub" width="140"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/arpanpathak/thor-thunder-tigress-platform"><img src="https://img.shields.io/github/stars/arpanpathak/thor-thunder-tigress-platform?style=for-the-badge&color=ff7a45" alt="Stars"/></a>
-  <a href="https://github.com/arpanpathak/thor-thunder-tigress-platform/actions/workflows/ci.yml"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/badges/ci.svg" alt="CI"/></a>
-  <a href="https://github.com/arpanpathak/thor-thunder-tigress-platform/blob/badges/summary.json"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/badges/coverage.svg" alt="Coverage"/></a>
+  <a href="https://github.com/arpanpathak/thor-thunder-tigress-platform/blob/main/book/tigress-cub-v2-engineering-report.pdf"><img src="https://img.shields.io/badge/📄_Paper_(PDF)-58c4ff?style=for-the-badge" alt="Research Paper PDF"/></a>
+  <a href="https://huggingface.co/arpanpathak/tigress_cub"><img src="https://img.shields.io/badge/🤗_Tigress_Cub_v2_(26B--A4B_NVFP4)-FFD21E?style=for-the-badge" alt="Tigress Cub v2 on Hugging Face"/></a>
+  <a href="https://huggingface.co/datasets/arpanpathak/scientific-computing-and-autonomous-systems-programming"><img src="https://img.shields.io/badge/🤗_Dataset_(Apache_2.0)-FFD21E?style=for-the-badge" alt="Dataset on Hugging Face"/></a>
+  <a href="https://github.com/arpanpathak/thor-thunder-tigress-platform/releases/tag/v2.0-tigress-cub"><img src="https://img.shields.io/badge/Release-v2.0--tigress--cub-16a34a?style=for-the-badge" alt="GitHub Release"/></a>
   <a href="https://arpanpathak.github.io/thor-thunder-tigress-platform/"><img src="https://img.shields.io/badge/Read_the_book-6dffa4?style=for-the-badge" alt="Read the book"/></a>
-  <a href="https://voltforge.tech"><img src="https://img.shields.io/badge/Live-voltforge.tech-58c4ff?style=for-the-badge" alt="Live at voltforge.tech"/></a>
+  <a href="https://voltforge.tech"><img src="https://img.shields.io/badge/Live-voltforge.tech-2563eb?style=for-the-badge" alt="Live at voltforge.tech"/></a>
 </p>
 
-<p align="center"><b>Engines</b></p>
-<div align="center">
-<table>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/nvidia.png" alt="TensorRT Edge-LLM" height="40"><br><sub>TensorRT Edge-LLM</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/nvidia.png" alt="TensorRT-LLM" height="40"><br><sub>TensorRT-LLM</sub></td>
-    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/vllm-dark.png"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/vllm-light.png" alt="vLLM" height="28"></picture><br><sub>vLLM</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/sglang.svg" alt="SGLang" height="30"><br><sub>SGLang</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/llamacpp.jpg" alt="llama.cpp" height="40"><br><sub>llama.cpp</sub></td>
-    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/ollama-dark.png"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/ollama.svg" alt="Ollama" height="40"></picture><br><sub>Ollama</sub></td>
-  </tr>
-</table>
-</div>
-
-<p align="center"><b>Coding agents</b></p>
-<div align="center">
-<table>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/claude.svg" alt="Claude Code" height="40"><br><sub>Claude Code</sub></td>
-    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/opencode-dark.svg"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/opencode-light.svg" alt="OpenCode" height="24"></picture><br><sub>OpenCode</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/openbatrangs.svg" alt="openBatarangs" height="40"><br><sub>openBatarangs</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/deepcode.svg" alt="Deep Code" height="40"><br><sub>Deep Code</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/deepseek.png" alt="DeepSeek Harness" height="40"><br><sub>DeepSeek Harness</sub></td>
-  </tr>
-</table>
-</div>
-
-<p align="center"><b>Models</b></p>
-<div align="center">
-<table>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/gemma.svg" alt="Gemma 4" height="40"><br><sub>Gemma 4</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/qwen.png" alt="Qwen" height="40"><br><sub>Qwen</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/arpanpathak/thor-thunder-tigress-platform/main/jetson-thor/clients/logos/nvidia.png" alt="Nemotron" height="40"><br><sub>Nemotron</sub></td>
-  </tr>
-</table>
-</div>
-
-- Engines: TensorRT Edge-LLM, vLLM, llama.cpp, Ollama. Any OpenAI-compatible backend (SGLang, `trtllm-serve`) can be added.
-- API: OpenAI `/v1/chat/completions` and Anthropic `/v1/messages`, routed by model name.
-- Coding agents: Claude Code, OpenCode, openBatarangs, Deep Code, DeepSeek Harness. One command each.
-- Models: Gemma 4 26B-A4B, 12B and 31B; Qwen3.6 35B-A3B and 27B; Qwen3.8 Flash Next and 27B; Qwen3.5 9B; Qwen2.5-Coder 7B; Nemotron 3 Nano 30B-A3B; Nemotron 3.5 Lightning 30B-A3B, Bolt 74B-A9B and Super VL 120B-A12B. Gemma 4 26B-A4B and Qwen3.6 35B-A3B are served now.
-- Chat UI: web search with citations, image and PDF attachments up to 200 MB.
-- Hosting: one encrypted key per person; voltforge.tech forwards to the cluster over Tailscale.
-- Eval: `spark` scores model output for prose and code quality.
-- Training data: 13,114 examples, 6.5M tokens, 35 sources.
-- Docs: a 30+ chapter book on the cluster, serving, data pipeline, security and keyring crypto.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/vLLM-2F58CD?style=flat-square&logo=vllm&logoColor=white" alt="vLLM"/>
-  <img src="https://img.shields.io/badge/Ollama-181717?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
-  <img src="https://img.shields.io/badge/TensorRT_Edge_LLM-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="TensorRT Edge LLM"/>
-  <img src="https://img.shields.io/badge/llama.cpp-3A3A3A?style=flat-square" alt="llama.cpp"/>
-  <img src="https://img.shields.io/badge/SGLang-4D6BFE?style=flat-square" alt="SGLang"/>
-</p>
+> **Open-weight 26B-parameter (4B active) sparse MoE LLM** fine-tuned from Google Gemma 4 on a single 128 GiB low-power edge GPU (~38 W average GPU power, ~0.22 kWh total energy) via assistant-masked BF16 LoRA (`r=32, alpha=64`, frozen MoE routers, 1,893 audited sequences, ~3.25M tokens, 243 Material Design SVGs) and selectively quantized to **NVFP4** (17.6 GiB on disk, 18.68 GiB resident weights).
+>
+> **Formal LL(1) tool grammar & deterministic Rust evaluation.** Replaces brittle JSON/heredoc schemas with a closed 11-tool LL(1) context-free grammar and verbatim triple-quoted literals recognized by a pushdown automaton in `O(n)` time and `O(1)` stack depth. Paired with FP8 KV caching and MTP-5, it serves the full **262,144-token context window** in ~30 GiB at 42.0 to 83.8 tok/s, halving tool stalls (40% to 20%) and eliminating rejection-recovery stalls under `spark agentic` (`T = 0.0`).
+>
+> **Fullstack private LLM cloud platform.** Multi-engine gateway (`vLLM`, `TensorRT Edge-LLM`, `TensorRT-LLM`, `SGLang`, `llama.cpp`, `Ollama`), OpenAI & Anthropic APIs, one-command support for Claude Code, OpenCode, `openBatarangs`, and Deep Code, encrypted keyring auth, web search + 200 MB PDF chat at `voltforge.tech`, and a 35-chapter engineering book.
 
 ### 🎸 StaleyNET: music from a sentence, from scratch in Rust
 
