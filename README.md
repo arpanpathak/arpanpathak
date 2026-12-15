@@ -69,7 +69,7 @@
 >
 > **Formal LL(1) tool grammar & deterministic Rust evaluation.** Replaces brittle JSON/heredoc schemas with a closed 11-tool LL(1) context-free grammar and verbatim triple-quoted literals recognized by a pushdown automaton in `O(n)` time and `O(1)` stack depth. Paired with FP8 KV caching and MTP-5, it serves the full **262,144-token context window** in ~30 GiB at 42.0 to 83.8 tok/s, halving tool stalls (40% to 20%) and eliminating rejection-recovery stalls under `spark agentic` (`T = 0.0`).
 >
-> **Fullstack private LLM cloud platform.** Multi-engine gateway (`vLLM`, `TensorRT Edge-LLM`, `TensorRT-LLM`, `SGLang`, `llama.cpp`, `Ollama`), OpenAI & Anthropic APIs, one-command support for Claude Code, OpenCode, `openBatarangs`, and Deep Code, encrypted keyring auth, web search + 200 MB PDF chat at `voltforge.tech`, and a 35-chapter engineering book.
+> **Thor Tigress Cub Chat & Fullstack Private LLM Cloud (`voltforge.tech`).** Agentic web-search chat with live SearXNG citations, thinking panel, image and 200 MB PDF attachments, and per-user encrypted keyring auth over Tailscale. Multi-engine gateway (`vLLM`, `TensorRT Edge-LLM`, `TensorRT-LLM`, `SGLang`, `llama.cpp`, `Ollama`) exposing OpenAI & Anthropic APIs for Claude Code, OpenCode, `openBatarangs`, and Deep Code, documented in a 35-chapter engineering book.
 
 ### 🎸 StaleyNET: music from a sentence, from scratch in Rust
 
