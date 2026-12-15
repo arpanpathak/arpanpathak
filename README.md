@@ -47,7 +47,7 @@
 
 ## ⚡ Flagships
 
-### 🐯 Tigress Cub v2 & Thor Thunder Tigress Platform: sovereign 26B-A4B MoE LLM & edge cloud
+### 🐯 Thor Thunder Tigress Platform: sovereign private LLM cloud for edge hardware
 
 <p align="center">
   <a href="https://github.com/arpanpathak/thor-thunder-tigress-platform">
@@ -58,20 +58,18 @@
 <p align="center">
   <a href="https://github.com/arpanpathak/thor-thunder-tigress-platform"><img src="https://img.shields.io/github/stars/arpanpathak/thor-thunder-tigress-platform?style=for-the-badge&color=ff7a45" alt="Stars"/></a>
   <a href="https://github.com/arpanpathak/thor-thunder-tigress-platform/blob/main/book/tigress-cub-v2-engineering-report.pdf"><img src="https://img.shields.io/badge/📄_Paper_(PDF)-58c4ff?style=for-the-badge" alt="Research Paper PDF"/></a>
-  <a href="https://huggingface.co/arpanpathak/tigress_cub"><img src="https://img.shields.io/badge/🤗_Tigress_Cub_v2_(26B--A4B_NVFP4)-FFD21E?style=for-the-badge" alt="Tigress Cub v2 on Hugging Face"/></a>
+  <a href="https://huggingface.co/arpanpathak/tigress_cub"><img src="https://img.shields.io/badge/🤗_Tigress_Cub_v2-FFD21E?style=for-the-badge" alt="Tigress Cub v2 on Hugging Face"/></a>
   <a href="https://huggingface.co/datasets/arpanpathak/scientific-computing-and-autonomous-systems-programming"><img src="https://img.shields.io/badge/🤗_Dataset_(Apache_2.0)-FFD21E?style=for-the-badge" alt="Dataset on Hugging Face"/></a>
   <a href="https://github.com/arpanpathak/thor-thunder-tigress-platform/releases/tag/v2.0-tigress-cub"><img src="https://img.shields.io/badge/Release-v2.0--tigress--cub-16a34a?style=for-the-badge" alt="GitHub Release"/></a>
   <a href="https://arpanpathak.github.io/thor-thunder-tigress-platform/"><img src="https://img.shields.io/badge/Read_the_book-6dffa4?style=for-the-badge" alt="Read the book"/></a>
   <a href="https://voltforge.tech"><img src="https://img.shields.io/badge/Live-voltforge.tech-2563eb?style=for-the-badge" alt="Live at voltforge.tech"/></a>
 </p>
 
-> **Open-weight 26B-parameter (4B active) sparse MoE LLM** fine-tuned from Google Gemma 4 on a single 128 GiB low-power edge GPU (~38 W average GPU power, ~0.22 kWh total energy) via assistant-masked BF16 LoRA (`r=32, alpha=64`, frozen MoE routers, 1,893 audited sequences, ~3.25M tokens, 243 Material Design SVGs) and selectively quantized to **NVFP4** (17.6 GiB on disk, 18.68 GiB resident weights).
+> **Sovereign Private Edge AI Cloud.** End-to-end infrastructure for curating datasets, fine-tuning, quantizing, serving, and evaluating open-weight language models locally on low-power edge hardware with zero cloud dependency. Built around a pure-Rust API gateway, multi-engine orchestrator (`vLLM`, `TensorRT Edge-LLM`, `TensorRT-LLM`, `SGLang`, `llama.cpp`, `Ollama`), encrypted per-user keyring authentication over Tailscale, and live hardware telemetry.
 >
-> **Formal LL(1) tool grammar & deterministic Rust evaluation.** Replaces brittle JSON/heredoc schemas with a closed 11-tool LL(1) context-free grammar and verbatim triple-quoted literals recognized by a pushdown automaton in `O(n)` time and `O(1)` stack depth. Paired with FP8 KV caching and MTP-5, it serves the full **262,144-token context window** in ~30 GiB at 42.0 to 83.8 tok/s, halving tool stalls (40% to 20%) and eliminating rejection-recovery stalls under `spark agentic` (`T = 0.0`).
+> **Thor Tigress Cub Chat (`voltforge.tech`).** Self-hosted agentic web-search chat powered by SearXNG with inline source citations, live reasoning panel, image and 200 MB PDF document analysis, multi-model switcher, and native terminal coding-agent integration (`openBatarangs`, OpenCode, Deep Code).
 >
-> **Thor Tigress Cub Chat (`voltforge.tech`).** Self-hosted agentic web-search chat powered by SearXNG with inline source citations, live reasoning panel, image and 200 MB PDF document analysis, multi-model switcher, and per-user encrypted keyring authentication over Tailscale.
->
-> **Fullstack Sovereign Edge LLM Cloud.** Pure-Rust API gateway and multi-engine orchestrator (`vLLM`, `TensorRT Edge-LLM`, `TensorRT-LLM`, `SGLang`, `llama.cpp`, `Ollama`) with native terminal coding-agent support (`openBatarangs`, OpenCode, Deep Code), live telemetry, Rust evaluation harness (`spark`), and a 35-chapter engineering book.
+> **Open-Weight Research & Verification.** Includes the **Tigress Cub v2** open-weight checkpoint, the Apache-2.0 systems-programming and agentic corpus, a formal LL(1) context-free tool-calling grammar, the deterministic Rust evaluation suite (`spark`), a two-column technical paper, and a 35-chapter engineering book.
 
 ### 🎸 StaleyNET: music from a sentence, from scratch in Rust
 
